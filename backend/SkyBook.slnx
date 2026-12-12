@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SkyBook.Api/SkyBook.Api.csproj" />
+    <Project Path="src/SkyBook.Application/SkyBook.Application.csproj" />
+    <Project Path="src/SkyBook.Domain/SkyBook.Domain.csproj" />
+    <Project Path="src/SkyBook.GdsSimulator/SkyBook.GdsSimulator.csproj" />
+    <Project Path="src/SkyBook.Infrastructure/SkyBook.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SkyBook.IntegrationTests/SkyBook.IntegrationTests.csproj" />
+    <Project Path="tests/SkyBook.UnitTests/SkyBook.UnitTests.csproj" />
+  </Folder>
+</Solution>
